@@ -12,9 +12,9 @@ public class ProductManagementSystemApplication {
 	public static void main(String[] args) {
 		SpringApplication.run(ProductManagementSystemApplication.class, args);
 	}
-	
+
 	@Bean
-	public OpenAPI getOpenAPI(){
+	public OpenAPI getOpenAPI() {
 		return new OpenAPI();
 	}
 

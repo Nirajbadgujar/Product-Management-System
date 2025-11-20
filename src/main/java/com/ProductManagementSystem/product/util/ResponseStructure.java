@@ -1,4 +1,4 @@
-package com.ProductManagementSystem.util;
+package com.ProductManagementSystem.product.util;
 
 import java.time.LocalDateTime;
 
